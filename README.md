@@ -23,23 +23,23 @@ Anyone can shorten a link — no account required. A single **admin** manages ev
 
 ### 🏠 Landing Page
 
-![Landing Page](screenshots/Landing_page.png)
+![Landing Page](snips/Landing_page.png)
 
 ### ✨ URL Shortening & Features
 
-![Features](screenshots/Features.png)
+![Features](snips/Features.png)
 
 ### 🔐 Admin Login
 
-![Admin Login](screenshots/LoginPage.png)
+![Admin Login](snips/LoginPage.png)
 
 ### 📊 Admin Dashboard
 
-![Admin Dashboard](screenshots/AdmDashboard.png)
+![Admin Dashboard](snips/AdmDashboard.png)
 
 ### 📈 Analytics Dashboard
 
-![Analytics Dashboard](screenshots/AnalyticsDashboard.png)
+![Analytics Dashboard](snips/AnalyticsDashboard.png)
 
 
 ## 🧰 Tech Stack
