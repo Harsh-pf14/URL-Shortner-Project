@@ -18,6 +18,30 @@ Anyone can shorten a link — no account required. A single **admin** manages ev
 - 📝 **Structured logging** — separate `app.log`, `request.log`, and `error.log` (Winston)
 - 🏗️ **Architecture** — MVC + service layer, modular backend structure
 
+
+## 📸 Screenshots
+
+### 🏠 Landing Page
+
+![Landing Page](screenshots/Landing_page.png)
+
+### ✨ URL Shortening & Features
+
+![Features](screenshots/Features.png)
+
+### 🔐 Admin Login
+
+![Admin Login](screenshots/LoginPage.png)
+
+### 📊 Admin Dashboard
+
+![Admin Dashboard](screenshots/AdmDashboard.png)
+
+### 📈 Analytics Dashboard
+
+![Analytics Dashboard](screenshots/AnalyticsDashboard.png)
+
+
 ## 🧰 Tech Stack
 
 | Layer | Technology |
@@ -31,7 +55,7 @@ Anyone can shorten a link — no account required. A single **admin** manages ev
 ## 📁 Project Structure
 
 ```
-url-shortener/
+URL-Shortner-Project/
 ├── public/
 │   ├── css/          # style.css (public site), dashboard.css (admin panel)
 │   ├── js/            # app.js, auth.js, dashboard.js, analytics.js
@@ -63,8 +87,8 @@ url-shortener/
 
 ### 2. Clone & install
 ```bash
-git clone https://github.com/<your-username>/url-shortener.git
-cd url-shortener
+git clone https://github.com/Harsh-pf14/URL-Shortner-Project.git
+cd URL-Shortner-Project
 npm install
 ```
 
@@ -161,6 +185,7 @@ Three independent log files are written to `server/logs/` at runtime:
 - `request.log` — every HTTP request with method, path, status, and duration
 - `error.log` — errors and stack traces
 
-## License
+## 👨‍💻 Author
 
-MIT
+**Harsh**
+GitHub: https://github.com/Harsh-pf14
