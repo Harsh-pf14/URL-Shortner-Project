@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexLink — Shorten Links. Simplify Sharing.</title>
+<meta name="description" content="Transform long URLs into secure, compact, and shareable links with lightning-fast redirection.">
+<link rel="icon" href="/images/logo/logo.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg nx-navbar">
+  <div class="container">
+    <a class="nx-logo" href="/">
+      <span class="mark"><img src="/images/logo/logo.svg" alt="" width="34" height="34"></span>
+      NexLink
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link nx-nav-link" href="#features">Features</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+          <a class="btn btn-nx-outline" href="/admin/login">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px; vertical-align:-2px;"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Admin
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="nx-hero" id="shorten">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <h1>Shorten links. Simplify sharing.</h1>
+        <p class="lead">Transform long URLs into secure, compact, and shareable links with lightning-fast redirection.</p>
+
+        <div class="nx-shorten-card">
+          <form id="heroShortenForm" novalidate>
+            <label class="nx-form-label" for="heroUrlInput">Long URL</label>
+            <input type="url" class="nx-input w-100 mb-3" id="heroUrlInput" placeholder="https://example.com/a/very/long/path" required>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="nx-form-label" for="heroAliasInput">Custom alias <span class="text-soft fw-normal">(optional)</span></label>
+                <input type="text" class="nx-input w-100" id="heroAliasInput" placeholder="my-custom-link">
+              </div>
+              <div class="col-sm-6">
+                <label class="nx-form-label" for="heroExpiryInput">Expiry date <span class="text-soft fw-normal">(optional)</span></label>
+                <input type="datetime-local" class="nx-input w-100" id="heroExpiryInput">
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-nx-primary w-100 mt-3" id="heroShortenBtn">Generate short URL</button>
+
+            <div class="nx-alert nx-alert-error mt-3" id="heroErrorAlert"></div>
+          </form>
+
+          <div class="nx-result-card" id="heroResultCard">
+            <div class="details">
+              <div class="short-url" id="heroResultShortUrl"></div>
+              <div class="original-url" id="heroResultOriginalUrl"></div>
+            </div>
+            <div class="actions">
+              <button class="btn btn-nx-outline btn-sm" id="heroCopyBtn" type="button">Copy</button>
+              <img class="qr" id="heroResultQr" src="" alt="QR code for short link">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Features -->
+<section class="nx-section" id="features">
+  <div class="container text-center">
+    <h2 class="nx-section-title">Everything you need to manage links</h2>
+    <p class="nx-section-sub mx-auto">Clean, focused tools for creating and sharing short links — at a glance.</p>
+    <div class="row g-4 text-start">
+      <div class="col-md-6 col-lg-4">
+        <div class="nx-feature-card">
+          <div class="nx-feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.07 0l1.41-1.41a5 5 0 00-7.07-7.07L10 6"/><path d="M14 11a5 5 0 00-7.07 0L5.5 12.4a5 5 0 007.07 7.07L14 18"/></svg></div>
+          <div class="nx-feature-title">Smart URL shortening <span class="arrow">↗</span></div>
+          <p>Custom aliases, automatic duplicate detection, and optional expiry dates keep your links clean and intentional.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nx-feature-card">
+          <div class="nx-feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM19 14h2v2h-2zM14 19h2v2h-2zM19 19h2v2h-2z"/></svg></div>
+          <div class="nx-feature-title">Instant QR codes <span class="arrow">↗</span></div>
+          <p>Every short link ships with a QR code automatically — ready to drop into print, packaging, or a slide deck.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nx-feature-card">
+          <div class="nx-feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-6 4 3 5-8"/></svg></div>
+          <div class="nx-feature-title">Real usage analytics <span class="arrow">↗</span></div>
+          <p>Click counts, last-access timestamps, and full click history power an admin dashboard that shows trends, not just totals.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nx-feature-card">
+          <div class="nx-feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-4z"/></svg></div>
+          <div class="nx-feature-title">Hardened security <span class="arrow">↗</span></div>
+          <p>Rate-limited API routes, hardened middleware, and parameterized queries throughout — no shortcuts in the data layer.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nx-feature-card">
+          <div class="nx-feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
+          <div class="nx-feature-title">Expiry &amp; soft delete <span class="arrow">↗</span></div>
+          <p>Links can expire automatically or be soft-deleted and restored without losing history — all from the admin dashboard.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nx-feature-card">
+          <div class="nx-feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <div class="nx-feature-title">Custom LFU cache <span class="arrow">↗</span></div>
+          <p>A hand-built least-frequently-used cache sits in front of every redirect, cutting repeat database queries to zero.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="nx-section pt-0">
+  <div class="container">
+    <div class="nx-cta">
+      <h2 class="mb-3">Your first short link is one paste away</h2>
+      <p class="mb-4">No account needed — paste a URL above and get a short link, QR code, and copy button instantly.</p>
+      <a href="#shorten" class="btn btn-nx-primary btn-lg">Shorten a link now</a>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

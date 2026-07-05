@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log
+.DS_Store
+server/logs/*.log
+*.log
+.env.local
+.vscode/
+coverage/
+.env
